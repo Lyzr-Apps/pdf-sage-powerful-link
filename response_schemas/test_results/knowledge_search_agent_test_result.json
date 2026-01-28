@@ -1,0 +1,28 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697a2d0a63fc9059d8aa1e83",
+  "test_message": "What are the key findings from the documents?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-28T15:37:26.541453",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find relevant information about this topic in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Try rephrasing your question",
+        "Upload more documents on this topic"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T19:32:12Z",
+      "documents_searched": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I couldn't find relevant information about this topic in the uploaded documents.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"related_topics\": [],\n    \"follow_up_suggestions\": [\"Try rephrasing your question\", \"Upload more documents on this topic\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-13T19:32:12Z\",\n    \"documents_searched\": 0\n  }\n}"
+}
